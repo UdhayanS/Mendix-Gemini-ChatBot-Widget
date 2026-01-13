@@ -1,5 +1,5 @@
 ## SimpleChatbot
-[A lightweight chatbot widget that answers common user questions with predefined responses.]
+A lightweight chatbot widget that answers common user questions with predefined responses.
 
 ## Features
 Works on Mendix Studio Pro 10+
@@ -8,7 +8,7 @@ Works on Mendix Studio Pro 10+
 Requires Gemini API
 
 ## Demo project
-[link to sandbox]
+[[link to sandbox]](https://marketplace.mendix.com/link/component/247325)
 
 ## Development and contribution
 
